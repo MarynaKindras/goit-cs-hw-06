@@ -109,3 +109,17 @@ dist
 __pycache__/
 
 mongo_data
+
+# IDE-specific files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Python virtual environment
+.venv/
+__pycache__/
+
+# System files (Windows/macOS)
+.DS_Store
+Thumbs.db
